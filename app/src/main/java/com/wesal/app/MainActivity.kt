@@ -4,6 +4,7 @@ package com.wesal.app
 import android.app.Activity
 import android.os.Bundle
 import android.graphics.Color
+import android.graphics.Typeface
 import android.view.Gravity
 import android.widget.LinearLayout
 import android.widget.TextView
@@ -22,7 +23,8 @@ class MainActivity : Activity() {
 
         val title = TextView(this).apply {
             text = "وصال"
-            textSize = 42f
+            textSize = 58f
+            typeface = Typeface.create("serif", Typeface.BOLD)
             setTextColor(Color.rgb(20, 130, 85))
             gravity = Gravity.CENTER
         }
@@ -30,9 +32,10 @@ class MainActivity : Activity() {
         val subtitle = TextView(this).apply {
             text = "قريب منك... حتى بدون إنترنت"
             textSize = 18f
+            typeface = Typeface.create("sans-serif", Typeface.NORMAL)
             setTextColor(Color.DKGRAY)
             gravity = Gravity.CENTER
-            setPadding(0, 20, 0, 40)
+            setPadding(0, 24, 0, 40)
         }
 
         layout.addView(title)
