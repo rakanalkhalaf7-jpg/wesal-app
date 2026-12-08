@@ -1,0 +1,22 @@
+
+name: Build Wesal APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Prepare build environment
+        run: |
+          echo "Wesal Android project setup"
+          echo "Waiting for Android project files"
+          
